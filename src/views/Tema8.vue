@@ -120,7 +120,7 @@
           .tarjeta.bg-white.p-4
             TarjetaAudio.color-acento-botones.mb-2.p-3(
             texto="Pódcast: Momentos de verdad: cada interacción cuenta"
-            :audio="require_src('@/assets/curso/temas/t8/podcast.svg')"
+            :audio="require_src('@/assets/curso/temas/t8/podcast.mp3')"
         )
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
             p.mb-0 
