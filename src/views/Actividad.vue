@@ -177,7 +177,7 @@ export default {
             },
             {
               id: 'c',
-              texto: 'Realizar seguimiento y brindar soporte postventa.',
+              texto: 'Realizar seguimiento y brindar soporte posventa.',
               esCorrecta: true,
             },
             {
@@ -364,7 +364,7 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'La atención postventa.',
+              texto: 'La atención posventa.',
               esCorrecta: true,
             },
             {

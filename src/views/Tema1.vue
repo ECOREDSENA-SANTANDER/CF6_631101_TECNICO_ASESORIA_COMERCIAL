@@ -47,7 +47,7 @@
                   img(src='@/assets/curso/temas/t1/2.svg', alt='')
             h4.text-center Servicio invisible
             p Corresponde a los procesos internos que respaldan la prestación del servicio, aunque el cliente no tenga contacto directo con ellos. Comprende la gestión administrativa, la coordinación del personal, el control de inventarios, los sistemas de información, el mantenimiento de equipos y las actividades logísticas.
-            p Por su parte, un ejemplo del servicio invisible comprende la gestión de proveedores, el almacenamiento de materias primas, la preparación de alimentos y los controles internos de calidad.
+            p En el mismo restaurante, el servicio invisible comprende la gestión de proveedores, el almacenamiento de materias primas, la preparación de alimentos y los controles internos de calidad.
 
       p Aunque el cliente no participe directamente en estos últimos procesos, su adecuada ejecución influye en la calidad, la oportunidad y la confiabilidad del servicio recibido.
 

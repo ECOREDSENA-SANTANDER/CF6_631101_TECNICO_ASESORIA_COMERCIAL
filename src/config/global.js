@@ -207,7 +207,7 @@ export default {
     {
       termino: 'Ciclo del servicio',
       significado:
-        'secuencia de etapas e interacciones que experimenta un cliente durante su relación con una organización, desde el contacto inicial hasta la atención postventa y el seguimiento de su satisfacción.',
+        'secuencia de etapas e interacciones que experimenta un cliente durante su relación con una organización, desde el contacto inicial hasta la atención posventa y el seguimiento de su satisfacción.',
     },
     {
       termino: 'Triángulo del servicio',
