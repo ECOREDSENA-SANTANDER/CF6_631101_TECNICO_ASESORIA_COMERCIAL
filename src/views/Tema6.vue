@@ -43,7 +43,7 @@
             .col-md-12.mb-4.mb-md-0
               p Verificación de la entrega del producto o de la prestación del servicio conforme a los compromisos establecidos.
 
-          .row(numero="6" titulo="Atención postventa")
+          .row(numero="6" titulo="Atención posventa")
             .col-md-12.mb-4.mb-md-0
               p Acompañamiento posterior a la compra para atender inquietudes, garantías, solicitudes o reclamaciones.
 

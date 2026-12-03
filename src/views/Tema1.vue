@@ -16,7 +16,7 @@
               .col-lg-10 
                 p La atención al cliente comprende el conjunto de acciones, procedimientos y estrategias que desarrolla una organización para identificar y atender las necesidades, expectativas y requerimientos de sus clientes durante las diferentes etapas de la relación comercial. Su propósito es proporcionar una experiencia satisfactoria, fortalecer la confianza y establecer relaciones duraderas que contribuyan al cumplimiento de los objetivos empresariales.
             p A partir de estos conceptos, es importante diferenciar el servicio de la atención al cliente. El #[b servicio al cliente] comprende las actividades y los recursos de los que dispone una organización para responder a las necesidades del consumidor antes, durante y después de la compra. Por su parte, la #[b atención al cliente] se relaciona directamente con las interacciones mediante las cuales se proporciona información, orientación, acompañamiento y solución a los requerimientos presentados.
-            p En este proceso, el asesor comercial desempeña un papel fundamental, debido a que establece contacto directo con el cliente, identifica sus características y necesidades, ofrece alternativas de solución y realiza seguimiento a su experiencia. Estas acciones no se limitan a concretar una venta, sino que también incluyen el acompañamiento postventa, la gestión de solicitudes y la identificación de oportunidades de mejora.
+            p En este proceso, el asesor comercial desempeña un papel fundamental, debido a que establece contacto directo con el cliente, identifica sus características y necesidades, ofrece alternativas de solución y realiza seguimiento a su experiencia. Estas acciones no se limitan a concretar una venta, sino que también incluyen el acompañamiento posventa, la gestión de solicitudes y la identificación de oportunidades de mejora.
           .col-lg-4.col-10.col-md-7
             img(src='@/assets/curso/temas/t1/img02.png', alt='')
 
@@ -36,6 +36,7 @@
             h4.text-center Servicio visible
             p Comprende las actividades, los espacios, los recursos y las interacciones que el cliente experimenta directamente durante la prestación del servicio. Incluye la atención del personal, la información proporcionada, las instalaciones, los canales de comunicación, los tiempos de respuesta y la entrega del producto o servicio.
             p Por ejemplo, en un restaurante, el servicio visible incluye la recepción del cliente, la atención del personal, la presentación del menú y la entrega de los alimentos.
+
 
 
         .col-sm-9.col-lg-6.mb-4.mb-lg-0(data-aos="fade-left")
@@ -111,7 +112,7 @@
           h4.text-center Oportunidad
           p.text-center.mb-0 Implica responder a las solicitudes dentro de los tiempos establecidos y conforme a las condiciones del servicio.
 
-      p Estas características pueden manifestarse de manera diferente según el sector económico. Por ejemplo, una empresa de servicios médicos debe priorizar la seguridad, la confidencialidad y la oportunidad; una empresa logística debe garantizar información sobre los envíos y el cumplimiento de los tiempos de entrega; mientras que un establecimiento comercial debe facilitar la orientación, la compra y la atención postventa.
+      p Estas características pueden manifestarse de manera diferente según el sector económico. Por ejemplo, una empresa de servicios médicos debe priorizar la seguridad, la confidencialidad y la oportunidad; una empresa logística debe garantizar información sobre los envíos y el cumplimiento de los tiempos de entrega; mientras que un establecimiento comercial debe facilitar la orientación, la compra y la atención posventa.
 
       separador
       #t_1_2.titulo-segundo.mb-4(data-aos="fade-left")

@@ -35,7 +35,7 @@
             .tarjeta.color-acento-botones--borde.p-4(titulo="Comunicación continua")
               p Mantener canales de contacto que permitan proporcionar información y atender requerimientos oportunamente.
 
-            .tarjeta.color-acento-botones--borde.p-4(titulo="Seguimiento postventa")
+            .tarjeta.color-acento-botones--borde.p-4(titulo="Seguimiento posventa")
               p Verificar la satisfacción del cliente después de la compra e identificar posibles dificultades.
 
             .tarjeta.color-acento-botones--borde.p-4(titulo="Gestión de inconformidades")

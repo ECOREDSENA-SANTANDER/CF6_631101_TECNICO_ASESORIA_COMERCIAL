@@ -78,7 +78,7 @@
                   img(src='@/assets/curso/temas/t3/2.svg', alt='')
             p Por su parte, la NTC-ISO 9001:2015 establece requisitos para implementar sistemas de gestión de la calidad orientados a proporcionar productos y servicios que cumplan las condiciones aplicables y contribuyan a incrementar la satisfacción del cliente.
     p Estas normas constituyen referentes para fortalecer la gestión organizacional y promover una cultura de calidad basada en el cumplimiento de requisitos, la evaluación de resultados y el mejoramiento continuo. En este sentido, las empresas deben disponer de canales de información y atención que faciliten la gestión de solicitudes de manera presencial o mediante herramientas tecnológicas. Asimismo, es necesario aplicar procedimientos de comunicación, gestión documental, protección de datos personales y atención de requerimientos, de acuerdo con las políticas institucionales y la normativa vigente.
-    p(data-aos="fade-left") La evaluación de la satisfacción y el seguimiento a la experiencia del cliente permiten determinar acciones postventa fundamentadas en información verificable. Estas acciones contribuyen a resolver dificultades, prevenir su recurrencia y fortalecer las relaciones comerciales mediante una atención responsable, oportuna y orientada al mejoramiento continuo.
+    p(data-aos="fade-left") La evaluación de la satisfacción y el seguimiento a la experiencia del cliente permiten determinar acciones posventa fundamentadas en información verificable. Estas acciones contribuyen a resolver dificultades, prevenir su recurrencia y fortalecer las relaciones comerciales mediante una atención responsable, oportuna y orientada al mejoramiento continuo.
 
 
 

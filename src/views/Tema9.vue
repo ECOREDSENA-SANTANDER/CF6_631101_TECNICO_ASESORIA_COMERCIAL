@@ -12,7 +12,7 @@
           img(src='@/assets/curso/temas/t9/img01.png', alt='')
         .col-lg-7
           p La trazabilidad del servicio al cliente es el proceso que permite registrar, organizar y realizar seguimiento a las interacciones, solicitudes y actuaciones desarrolladas durante la relación comercial. Su finalidad es disponer de información que facilite conocer el historial de atención, verificar el cumplimiento de compromisos y evaluar la calidad del servicio.
-          p Este proceso comprende el seguimiento desde la recepción de una solicitud hasta su resolución y cierre, incluyendo las actividades realizadas, los responsables, los tiempos de respuesta y los resultados obtenidos. En las organizaciones comerciales, la trazabilidad permite identificar dificultades recurrentes, verificar el estado de los requerimientos y establecer acciones orientadas al mejoramiento de los procedimientos de atención y postventa.
+          p Este proceso comprende el seguimiento desde la recepción de una solicitud hasta su resolución y cierre, incluyendo las actividades realizadas, los responsables, los tiempos de respuesta y los resultados obtenidos. En las organizaciones comerciales, la trazabilidad permite identificar dificultades recurrentes, verificar el estado de los requerimientos y establecer acciones orientadas al mejoramiento de los procedimientos de atención y posventa.
           p Por ejemplo, cuando un cliente solicita una garantía, la empresa debe registrar la fecha de recepción, el producto relacionado, el motivo de la solicitud, las actuaciones realizadas y la respuesta proporcionada. Esta información permite reconstruir el proceso y verificar si se cumplieron los procedimientos establecidos.
 
     .subt.mb-4(data-aos='fade-right')
@@ -36,7 +36,7 @@
 
             li.d-flex
               i.fas.fa-angle-right2
-              p.mb-0 #[b Clasificación:] identificación del tipo de solicitud, como petición, queja, reclamo o requerimiento postventa.
+              p.mb-0 #[b Clasificación:] identificación del tipo de solicitud, como petición, queja, reclamo o requerimiento posventa.
 
             li.d-flex
               i.fas.fa-angle-right2
@@ -144,7 +144,7 @@
 
     .cajon.color-acento-contenido.p-4.mb-4(data-aos="fade-left")
       .h5 Ejemplo de aplicación
-      p.mb-0 Una empresa comercial registra 50 solicitudes postventa durante un mes, de las cuales 40 fueron resueltas dentro del plazo establecido y 10 presentaron retrasos. A partir de esta información, se determina un cumplimiento del 80 % y se analizan las causas de las demoras para proponer acciones que permitan mejorar los tiempos de respuesta.
+      p.mb-0 Una empresa comercial registra 50 solicitudes posventa durante un mes, de las cuales 40 fueron resueltas dentro del plazo establecido y 10 presentaron retrasos. A partir de esta información, se determina un cumplimiento del 80 % y se analizan las causas de las demoras para proponer acciones que permitan mejorar los tiempos de respuesta.
 
     p(data-aos="fade-left") El informe debe elaborarse con información verificable y conforme a los procedimientos institucionales, de manera que contribuya a la toma de decisiones y al mejoramiento continuo del servicio.
 

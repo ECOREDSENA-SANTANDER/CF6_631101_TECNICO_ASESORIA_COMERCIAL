@@ -162,7 +162,7 @@ export default {
         {
           id: 5,
           texto: '¿Qué acción favorece la fidelización después de una compra?',
-          imagen: '@/assets/actividad/imagen5.png',
+          imagen: '@/assets/actividad/imagen05.png',
           barajarRespuestas: true,
           opciones: [
             {
@@ -491,8 +491,8 @@ export default {
         {
           id: 15,
           texto:
-            '¿Cuál indicador aporta información para valorar la calidad de la atención?',
-          imagen: '@/assets/actividad/imagen5.png',
+            '¿Qué indicador aporta información para valorar la calidad de la atención?',
+          imagen: '@/assets/actividad/imagen05.png',
           barajarRespuestas: true,
           opciones: [
             {

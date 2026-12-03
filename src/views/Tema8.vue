@@ -40,7 +40,7 @@
             p Pueden influir positiva o negativamente en la satisfacción y confianza del cliente.
 
           .tarjeta.color-acento-botones--borde.p-4(titulo="Continuidad")
-            p Se presentan en diferentes etapas del ciclo del servicio, incluyendo la postventa.
+            p Se presentan en diferentes etapas del ciclo del servicio, incluyendo la posventa.
 
           .tarjeta.color-acento-botones--borde.p-4(titulo="Oportunidad de mejora")
             p Permiten identificar situaciones críticas y establecer acciones para fortalecer la calidad del servicio.
@@ -119,7 +119,7 @@
         .tarjeta.clr--pink.p-4.rounded-0.h-100.color-primario
           .tarjeta.bg-white.p-4
             TarjetaAudio.color-acento-botones.mb-2.p-3(
-            texto="Pódcast: Momentos de verdad: cada interacción cuenta"
+            texto="Pódcast. Momentos de verdad: cada interacción cuenta"
             :audio="require_src('@/assets/curso/temas/t8/podcast.mp3')"
         )
             .indicador--click(v-if="mostrarIndicadorTarjetaAudio")

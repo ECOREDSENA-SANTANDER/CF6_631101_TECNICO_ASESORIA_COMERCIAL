@@ -255,7 +255,7 @@ export default {
     },
     {
       referencia:
-        'Prieto Herrera, J. E. (2014). Gerencia del servicio: La clave para ganar todos (3.ª ed.). Ecoe Ediciones.',
+        'Prieto Herrera, J. E. (2014). Gerencia del servicio: la clave para ganar todos (3.ª ed.). Ecoe Ediciones.',
     },
     {
       referencia:
@@ -289,7 +289,7 @@ export default {
         {
           nombre: 'Javier del Carmen Martínez Pérez',
           cargo: 'Experto temático',
-          centro: 'Regional Bolívar - Centro de Comercio y Servicios',
+          centro: 'Centro de Comercio y Servicios - Regional Bolívar',
         },
         {
           nombre: 'Sandra Paola Morales Páez',
@@ -307,12 +307,12 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
+          nombre: 'Leonardo Castellanos Rodríguez',
           cargo: 'Desarrollador <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -322,7 +322,7 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Yineth Ibette Gonzalez Quintero',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },

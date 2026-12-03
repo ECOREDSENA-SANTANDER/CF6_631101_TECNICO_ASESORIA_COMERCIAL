@@ -16,7 +16,7 @@
               .col-lg-10 
                 p Los hallazgos en la atención al cliente corresponden a situaciones, comportamientos o resultados identificados durante la prestación del servicio que permiten reconocer fortalezas, dificultades, incumplimientos u oportunidades de mejora. Su identificación es fundamental para evaluar la experiencia del cliente y determinar acciones que contribuyan al fortalecimiento de los procesos comerciales.
             p Durante las interacciones con una organización pueden presentarse situaciones que afectan la satisfacción del consumidor, como demoras en la atención, información incompleta, incumplimiento de compromisos, dificultades en la entrega de productos o respuestas inadecuadas a sus solicitudes. Estas situaciones deben analizarse para establecer sus causas y determinar las medidas necesarias para evitar que se repitan. 
-            p La identificación de hallazgos requiere recopilar información mediante diferentes mecanismos, como encuestas de satisfacción, registros de peticiones, quejas y reclamos, seguimiento postventa y evaluación de los tiempos de respuesta. Los resultados obtenidos permiten reconocer aspectos críticos del servicio y establecer prioridades de intervención.
+            p La identificación de hallazgos requiere recopilar información mediante diferentes mecanismos, como encuestas de satisfacción, registros de peticiones, quejas y reclamos, seguimiento posventa y evaluación de los tiempos de respuesta. Los resultados obtenidos permiten reconocer aspectos críticos del servicio y establecer prioridades de intervención.
             p Por ejemplo, si una empresa identifica que varios clientes presentan reclamaciones por retrasos en las entregas, debe analizar los registros correspondientes, determinar las causas de los incumplimientos y proponer acciones que contribuyan a mejorar la coordinación logística y la comunicación con los consumidores.
           .col-lg-4.col-10.col-md-7
             img(src='@/assets/curso/temas/t5/img02.png', alt='')
@@ -113,7 +113,7 @@
                 p.mb-0 Implementar mecanismos de seguimiento a las solicitudes y reclamaciones.
               li.d-flex
                 i.fas.fa-angle-right2  
-                p.mb-0 Evaluar periódicamente la satisfacción del cliente mediante indicadores de servicio
+                p.mb-0 Evaluar periódicamente la satisfacción del cliente mediante indicadores de servicio.
 
     p Para establecer una acción de mejora es necesario identificar el hallazgo, analizar sus causas, definir la medida correspondiente, asignar responsables y establecer mecanismos que permitan verificar su efectividad.
 
